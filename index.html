@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>E-Shop</title>
+    <link rel="stylesheet" href="stsyleproject.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <h2>E-Shop</h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Shop</a>
+            <a href="#">About</a>
+            <a href="#">Cart <span id="cart-count">0</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <!--         <section class="section">
+
+        </section> -->
+        <h3 class="section-title">Featured Products</h3>
+        <div class="products two">
+
+            <div class="card">
+                <img
+                    src="https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/H27160s.jpg?im=Resize,width=750">
+                <h4>Product 1</h4>
+                <p>$29.99</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img
+                    src="https://eshop.umniah.com/media/catalog/product/cache/10f775673909dc895c411fb073a2d26d/a/p/applewatchsegps44mmmidnight.png">
+                <h4>Product 2</h4>
+                <p>$59.99</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+        </div>
+
+
+        <h3 class="section-title">Latest Arrivals</h3>
+        <div class="products two">
+
+            <div class="card">
+                <img src="https://r2media.horizondm.com/magefan_blog/xiaomi_redmi_buds_5_pro_-_black_-1.jpg">
+                <h4>Product 3</h4>
+                <p>$19.99</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="https://t3.ftcdn.net/jpg/04/99/35/86/360_F_499358624_rV6YZEPWXgKbGqcK4pcMRghHmHAs5cjk.jpg">
+                <h4>Product 4</h4>
+                <p>$99.99</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+        </div>
+
+
+        <h3 class="section-title">On Sale</h3>
+        <div class="products two">
+
+            <div class="card sale">
+                <img src="https://static.labeb.com/images/articles/86/Go%202-min637663768677382067-w960.jpg">
+                <p class="old-price">$49.99</p>
+                <p class="new-price">$34.99</p>
+                <button class="sale-btn" onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="card sale">
+                <img
+                    src="https://cdn-eshop.jo.zain.com/images/thumbs/0070258_baseus-bowie-h1s-noise-cancellation-wireless-headphones_600.webp">
+                <p class="old-price">$79.99</p>
+                <p class="new-price">$49.99</p>
+                <button class="sale-btn" onclick="addToCart()">Add to Cart</button>
+            </div>
+
+        </div>
+        <div class="button-container">
+            <button id="cartBtn1" onclick="deletecart()"> delete cart</button>
+
+        </div>
+    </main>
+    <footer>
+        <p> 2024 E-Shop · Privacy Policy · Terms of Service</p>
+    </footer>
+
+    <script src="project.js"></script> ;
+</body>
+
+</html>
